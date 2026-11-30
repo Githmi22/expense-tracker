@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>💰 Expense Tracker</h1>
+
+    <div class="summary-cards">
+        <div class="card">
+            <h3>Total Budget</h3>
+            <p id="totalBudget">Rs. 0</p>
+        </div>
+
+        <div class="card">
+            <h3>Total Spent</h3>
+            <p id="totalSpent">Rs. 0</p>
+        </div>
+
+        <div class="card">
+            <h3>Remaining</h3>
+            <p id="remainingAmount">Rs. 0</p>
+        </div>
+
+        <div class="card">
+            <h3>Remaining %</h3>
+            <p id="remainingPercentage">0%</p>
+        </div>
+    </div>
+
+    <h2>Set Budgets</h2>
+
+    <div class="budget-grid">
+
+        <div>
+            <label>Food</label>
+            <input type="number" id="budgetFood">
+        </div>
+
+        <div>
+            <label>Transport</label>
+            <input type="number" id="budgetTransport">
+        </div>
+
+        <div>
+            <label>Shopping</label>
+            <input type="number" id="budgetShopping">
+        </div>
+
+        <div>
+            <label>Entertainment</label>
+            <input type="number" id="budgetEntertainment">
+        </div>
+
+        <div>
+            <label>Bills</label>
+            <input type="number" id="budgetBills">
+        </div>
+
+        <div>
+            <label>Savings</label>
+            <input type="number" id="budgetSavings">
+        </div>
+
+    </div>
+
+    <button onclick="saveBudgets()">Save Budgets</button>
+
+    <hr>
+
+    <h2>Add Expense</h2>
+
+    <div class="expense-form">
+
+        <input type="date" id="date">
+
+        <select id="category">
+            <option>Food</option>
+            <option>Transport</option>
+            <option>Shopping</option> 
+            <option>Entertainment</option>
+            <option>Bills</option>
+            <option>Savings</option>
+        </select>
+
+        <input
+            type="text"
+            id="description"
+            placeholder="Description">
+
+        <input
+            type="number"
+            id="amount"
+            placeholder="Amount">
+
+        <button onclick="addExpense()">
+            Add Expense
+        </button>
+
+    </div>
+
+    <hr>
+
+    <h2>Budget Summary</h2>
+
+    <div id="budgetSummary"></div>
+
+    <hr>
+
+    <h2>Transactions</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>Date</th>
+                <th>Category</th>
+                <th>Description</th>
+                <th>Amount</th>
+                <th></th>
+            </tr>
+        </thead>
+
+        <tbody id="expenseList"></tbody>
+
+    </table>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
